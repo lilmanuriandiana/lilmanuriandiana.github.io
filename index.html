@@ -1,32 +1,80 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>my first website</title>
-    <link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>my first website</title>
+<style>
+  body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffb6c9, #c9b8ff, #a8c8ff);
+    display: flex; justify-content: center;
+    padding: 20px; margin: 0;
+  }
+  .card {
+    background: white; padding: 30px 25px;
+    border-radius: 20px; max-width: 420px; width: 100%;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+  }
+  h1 { color: #2a0a5e; margin: 0 0 10px 0; }
+  .subtitle { color: #555; }
+  .badge {
+    display: inline-block; background: #ff5a5a; color: white;
+    padding: 6px 14px; border-radius: 20px;
+    font-size: 13px; margin: 12px 0;
+  }
+  h3 { color: #2a0a5e; margin-top: 25px; }
+  .pill {
+    display: inline-block; background: #e6deff;
+    padding: 8px 14px; border-radius: 20px;
+    margin: 4px; font-size: 14px;
+  }
+  .btn-github {
+    display: inline-block; background: #2563eb; color: white;
+    text-decoration: none; padding: 10px 18px;
+    border-radius: 10px; font-weight: bold;
+  }
+  img {
+    width: 200px; height: 200px; object-fit: cover;
+    border-radius: 50%; display: block;
+    margin: 10px auto; border: 4px solid #e6deff;
+  }
+  input {
+    width: 100%; padding: 12px; border-radius: 10px;
+    border: 1px solid #ccc; box-sizing: border-box;
+  }
+  button {
+    width: 100%; padding: 12px; margin-top: 10px;
+    background: #6d5bff; color: white; border: none;
+    border-radius: 10px; font-size: 16px; font-weight: bold;
+  }
+  .footer { color: #888; font-size: 12px; margin-top: 20px; }
+</style>
 </head>
 <body>
-    <h1 id="judul-utama">welcome to my website</h1>
-    <p>
-        Hello! my name is Lilma.
-        i am learning web development.
-    </p>
-    <p class="sorotan">Important information</p>
 
-    <h2>My interests</h2>
-    <ul>
-        <li>Programming</li>
-        <li>Technology</li>
-        <li>Music</li>
-    </ul>
+<div class="card">
+  <h1>welcome to my website</h1>
+  <p class="subtitle">Hello! my name is Lilma. i am learning web development.</p>
+  <span class="badge">Important information</span>
 
-    <h2>My favorite website</h2>
-    <a href="https://github.com">Kunjungi GitHub</a>
+  <h3>My interests</h3>
+  <span class="pill">Programming</span>
+  <span class="pill">Technology</span>
+  <span class="pill">Music</span>
 
-    <h2>My photo</h2>
-    <img src="lilma.jpg" alt="My profile photo" width="200">
+  <h3>My favorite website</h3>
+  <a class="btn-github" href="https://github.com">Kunjungi GitHub</a>
 
-    <h2>contact me</h2>
-    <input type="text" placeholder="your name">
-    <button>Submit</button>
+  <h3>My photo</h3>
+  <img src="lilma.jpg">
+
+  <h3>contact me</h3>
+  <input type="text" placeholder="your name">
+  <button>Submit</button>
+
+  <p class="footer">© 2024 Lilma • Built with love while learning web development</p>
+</div>
+
 </body>
 </html>
